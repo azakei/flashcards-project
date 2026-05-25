@@ -1,4 +1,4 @@
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from .flashcard import Flashcard
 
 
@@ -6,4 +6,4 @@ from .flashcard import Flashcard
 class Set:
     name: str
     description: str
-    flashcards: list[Flashcard]
+    flashcards: list[Flashcard] = field(default_factory=list)

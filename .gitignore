@@ -7,6 +7,6 @@ __pycache__/
 env/
 venv/
 
-# Non project files
+# Private project files
 _reflexion/
 backend/_experimentation

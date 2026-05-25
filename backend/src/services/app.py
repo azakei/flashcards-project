@@ -1,7 +1,8 @@
 from backend.src.models.app import App
 from backend.src.models.folder import Folder
 
-def add_folder(app: App, folder_name: str, folder_description: str = ""):
+
+def create_folder(app: App, folder_name: str, folder_description: str = ""):
     stripped_folder_name = folder_name.strip()
     if stripped_folder_name == "":
         raise ValueError("The folder name is empty.")
